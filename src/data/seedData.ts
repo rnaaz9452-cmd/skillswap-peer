@@ -23,12 +23,12 @@ export function createSeedMembers(): Member[] {
   return [
     {
       id: 'mem-ritik',
-      name: 'Ritik',
-      rollNumber: 'CS-2026-101',
+      name: 'Rifat Nazz',
+      rollNumber: '2601030070',
       specialty: 'Web Development & Python',
       bio: 'Full-stack builder focused on React, TypeScript, and Python automation.',
       avatarColor: 'from-indigo-500 to-blue-600',
-      initials: 'RK',
+      initials: 'RN',
       joinedAt,
     },
     {
