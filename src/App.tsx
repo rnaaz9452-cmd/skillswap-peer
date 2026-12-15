@@ -267,6 +267,10 @@ export function App() {
                 <Coins className="h-4 w-4" />
                 <span>{wallet.balance} Credits</span>
               </div>
+              <div className="flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">
+                <span className="text-slate-400">Roll No:</span>
+                <span className="font-mono text-indigo-600 dark:text-indigo-400">{DEVELOPER_ROLL_NUMBER}</span>
+              </div>
             </div>
 
             <div className="flex items-center gap-2.5">
